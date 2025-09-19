@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Practice 3 - Password Verification</title>
+</head>
+<body>
+  <h2>Password Verification</h2>
+
+  <p>Enter your password twice:</p>
+  <input type="password" id="pass1" placeholder="Password"><br><br>
+  <input type="password" id="pass2" placeholder="Re-enter Password"><br><br>
+
+  <button onclick="checkPassword()">Verify</button>
+
+  <script>
+    function checkPassword() {
+      // Get the input values
+      var p1 = document.getElementById("pass1").value;
+      var p2 = document.getElementById("pass2").value;
+
+      // Check length
+      if (p1.length < 8) {
+        alert("Password must be at least 8 characters long!");
+      }
+      // Check match
+      else if (p1 !== p2) {
+        alert("Passwords do not match!");
+      }
+      // Success
+      else {
+        alert("Passwords match!");
+      }
+    }
+  </script>
+</body>
+</html>
